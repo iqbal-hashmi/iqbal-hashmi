@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Iqbal Hassan 👋</h1>
 
 <p align="center">
-  <b>AI Developer · Desktop Apps · AI Tools · Trading Tools</b><br>
+  <b>AI Developer · Forex & Gold Trader · Desktop Apps · AI Tools</b><br>
   I build free, practical software that works in our own languages: Urdu, Hindi and English.
 </p>
 
@@ -16,7 +16,7 @@
 
 - 🛠️ As an **AI developer**, I build **desktop apps and AI tools** that solve everyday problems, and I give them away **for free**.
 - 🗣️ Many of my tools are made for **Urdu and Hindi speakers**, from text to speech to correct Urdu pronunciation in AI songs.
-- 📈 I also build **trading tools**: strategy backtesters and helpers for MetaTrader 5.
+- 📈 **Forex & Gold (XAUUSD) trader** with **3+ years of experience** in the market and a **profitable trading record**. I build my own trading tools too: strategy backtesters, TradingView indicators and MetaTrader 5 helpers.
 - 🌐 All my software is free to download on **[OpenBuild Hub](https://openbuildhub.vercel.app)**.
 
 ---
@@ -27,7 +27,7 @@
 |---|---|---|
 | 🎙️ **[Awaaz Studio](https://github.com/iqbal-hashmi/awaaz-studio)** | Free **Text to Speech** app for Windows. Turns any script into natural audio in 10+ languages (Urdu, Hindi, English and more), with character voices, **voice cloning**, story mode and an **AI song studio**. | Python · Tkinter · PyTorch |
 | 📈 **[Tapa Tap TopG – TradingView Indicator](https://openbuildhub.vercel.app/products/tapa-tap-topg-tradingview-indicator-2089)** | Free TradingView indicator (Pine Script v6) that auto-draws market structure levels: TJL1/TJL2, CHoCH, QML, IQML, SBR/RBS, DT/DB and ISS, with alerts. | Pine Script v6 |
-| 📊 **[XAUUSD Strategy Backtester](https://github.com/iqbal-hashmi/IqbalHasHmii)** | Backtests gold (XAUUSD) strategies on about 5 years of MT5 data (H1, M15, M5): EMA cross, engulfing + retracement and SMC order blocks, with reports, trade lists and equity curves. | Python · pandas · NumPy · matplotlib |
+| 📊 **[AurumLab: XAUUSD Backtester](https://github.com/iqbal-hashmi/aurumlab-xauusd-backtester)** | Backtests gold (XAUUSD) strategies on about 5 years of MT5 data (H1, M15, M5): EMA cross, engulfing + retracement and SMC order blocks, with reports, trade lists and equity curves. | Python · pandas · NumPy · matplotlib |
 
 ---
 
