@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Iqbal Hassan 👋</h1>
 
 <p align="center">
-  <b>Software Developer · Desktop Apps · AI Tools · Trading Tools</b><br>
+  <b>AI Developer · Desktop Apps · AI Tools · Trading Tools</b><br>
   I build free, practical software that works in our own languages: Urdu, Hindi and English.
 </p>
 
@@ -14,7 +14,7 @@
 
 ### 🙋 About me
 
-- 🛠️ I build **desktop apps and AI tools** that solve everyday problems, and I give them away **for free**.
+- 🛠️ As an **AI developer**, I build **desktop apps and AI tools** that solve everyday problems, and I give them away **for free**.
 - 🗣️ Many of my tools are made for **Urdu and Hindi speakers**, from text to speech to correct Urdu pronunciation in AI songs.
 - 📈 I also build **trading tools**: strategy backtesters and helpers for MetaTrader 5.
 - 🌐 All my software is free to download on **[OpenBuild Hub](https://openbuildhub.vercel.app)**.
