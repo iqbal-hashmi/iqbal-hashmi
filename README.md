@@ -26,7 +26,19 @@
 | Project | What it does | Built with |
 |---|---|---|
 | 🎙️ **[Awaaz Studio](https://github.com/iqbal-hashmi/awaaz-studio)** | Free **Text to Speech** app for Windows. Turns any script into natural audio in 10+ languages (Urdu, Hindi, English and more), with character voices, **voice cloning**, story mode and an **AI song studio**. | Python · Tkinter · PyTorch |
+| 📈 **[Tapa Tap TopG – TradingView Indicator](https://openbuildhub.vercel.app/products/tapa-tap-topg-tradingview-indicator-2089)** | Free TradingView indicator (Pine Script v6) that auto-draws market structure levels: TJL1/TJL2, CHoCH, QML, IQML, SBR/RBS, DT/DB and ISS, with alerts. | Pine Script v6 |
 | 📊 **[XAUUSD Strategy Backtester](https://github.com/iqbal-hashmi/IqbalHasHmii)** | Backtests gold (XAUUSD) strategies on about 5 years of MT5 data (H1, M15, M5): EMA cross, engulfing + retracement and SMC order blocks, with reports, trade lists and equity curves. | Python · pandas · NumPy · matplotlib |
+
+---
+
+### 📦 My apps on OpenBuild Hub
+
+[**OpenBuild Hub**](https://openbuildhub.vercel.app) is a free platform where makers publish software (desktop apps, mobile apps, websites, AI tools, scripts) and anyone can download it for free, each with its licence and safety checks shown. People can also share ideas for software they need. I'm a **Verified maker** there, and all my published apps are free:
+
+| App | Platform | Licence | Download |
+|---|---|---|---|
+| 🎙️ Awaaz Studio – Text to Speech | Windows | MIT | [Get it](https://openbuildhub.vercel.app/products/awaaz-studio-97b3) |
+| 📈 Tapa Tap TopG – TradingView Indicator | TradingView | Apache 2.0 | [Get it](https://openbuildhub.vercel.app/products/tapa-tap-topg-tradingview-indicator-2089) |
 
 ---
 
@@ -40,6 +52,7 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/MetaTrader%205-0B3D91?style=flat-square&logo=metatrader&logoColor=white" alt="MetaTrader 5">
+  <img src="https://img.shields.io/badge/Pine%20Script-131722?style=flat-square&logo=tradingview&logoColor=white" alt="Pine Script">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows">
 </p>
