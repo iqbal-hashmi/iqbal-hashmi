@@ -16,7 +16,7 @@
 
 - 🛠️ As an **AI developer**, I build **desktop apps and AI tools** that solve everyday problems, and I give them away **for free**.
 - 🗣️ Many of my tools are made for **Urdu and Hindi speakers**, from text to speech to correct Urdu pronunciation in AI songs.
-- 📈 **Forex & Gold (XAUUSD) trader** with **3+ years of experience** in the market and a **profitable trading record**. I build my own trading tools too: strategy backtesters, TradingView indicators and MetaTrader 5 helpers.
+- 📈 **Forex & Gold (XAUUSD) trader** with **3+ years of experience** in the market and a **profitable trading record**. My trading style combines **Price Action**, **ICT (Inner Circle Trader) concepts** and **Volume analysis**. I build my own trading tools too: strategy backtesters, TradingView indicators and MetaTrader 5 helpers.
 - 🌐 All my software is free to download on **[OpenBuild Hub](https://openbuildhub.vercel.app)**.
 
 ---
@@ -58,6 +58,8 @@
 </p>
 
 **Areas:** desktop apps · text to speech & voice · AI music · trading & backtesting · data analysis
+
+**Trading:** Price Action · ICT concepts · Volume analysis · Forex & Gold (XAUUSD)
 
 ---
 
